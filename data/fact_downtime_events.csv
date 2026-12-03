@@ -1,0 +1,427 @@
+downtime_id,production_id,downtime_reason,downtime_minutes
+1,2,Tool breakage,45
+2,6,Quality inspection delay,36
+3,10,Tool breakage,48
+4,12,Changeover / Setup,44
+5,14,Changeover / Setup,39
+6,15,Tool breakage,50
+7,17,Changeover / Setup,37
+8,18,Material shortage,40
+9,21,Quality inspection delay,49
+10,23,Material shortage,49
+11,27,Quality inspection delay,49
+12,29,Tool breakage,36
+13,30,Changeover / Setup,46
+14,33,Changeover / Setup,35
+15,39,Material shortage,37
+16,40,Quality inspection delay,40
+17,42,Changeover / Setup,48
+18,46,Tool breakage,31
+19,47,Quality inspection delay,43
+20,50,Quality inspection delay,41
+21,54,Quality inspection delay,45
+22,58,Changeover / Setup,42
+23,60,Quality inspection delay,49
+24,61,Tool breakage,39
+25,63,Material shortage,41
+26,69,Machine maintenance,39
+27,71,Tool breakage,47
+28,72,Material shortage,47
+29,75,Tool breakage,31
+30,77,Changeover / Setup,45
+31,81,Changeover / Setup,40
+32,82,Machine maintenance,32
+33,84,Machine maintenance,47
+34,85,Changeover / Setup,39
+35,87,Material shortage,39
+36,88,Material shortage,45
+37,90,Quality inspection delay,32
+38,93,Tool breakage,40
+39,95,Material shortage,45
+40,99,Machine maintenance,43
+41,103,Machine maintenance,32
+42,105,Machine maintenance,31
+43,106,Quality inspection delay,50
+44,108,Material shortage,44
+45,110,Tool breakage,30
+46,111,Tool breakage,35
+47,112,Quality inspection delay,31
+48,114,Changeover / Setup,35
+49,115,Tool breakage,40
+50,117,Changeover / Setup,36
+51,118,Quality inspection delay,41
+52,120,Machine maintenance,44
+53,121,Quality inspection delay,31
+54,123,Tool breakage,34
+55,131,Machine maintenance,32
+56,134,Machine maintenance,48
+57,137,Changeover / Setup,49
+58,138,Machine maintenance,36
+59,141,Changeover / Setup,38
+60,144,Tool breakage,41
+61,146,Machine maintenance,50
+62,147,Machine maintenance,31
+63,161,Changeover / Setup,44
+64,165,Tool breakage,39
+65,166,Material shortage,48
+66,172,Tool breakage,41
+67,174,Quality inspection delay,33
+68,182,Material shortage,31
+69,183,Tool breakage,46
+70,184,Machine maintenance,37
+71,188,Material shortage,31
+72,192,Changeover / Setup,37
+73,193,Quality inspection delay,45
+74,195,Material shortage,30
+75,197,Machine maintenance,44
+76,198,Changeover / Setup,34
+77,212,Machine maintenance,31
+78,213,Changeover / Setup,47
+79,214,Material shortage,49
+80,218,Changeover / Setup,50
+81,221,Quality inspection delay,46
+82,222,Material shortage,35
+83,223,Changeover / Setup,42
+84,228,Quality inspection delay,47
+85,230,Material shortage,49
+86,233,Machine maintenance,41
+87,234,Quality inspection delay,47
+88,238,Tool breakage,36
+89,239,Changeover / Setup,47
+90,240,Changeover / Setup,50
+91,241,Quality inspection delay,36
+92,243,Quality inspection delay,48
+93,244,Machine maintenance,40
+94,248,Changeover / Setup,37
+95,249,Tool breakage,31
+96,252,Material shortage,33
+97,254,Material shortage,46
+98,261,Quality inspection delay,39
+99,265,Tool breakage,38
+100,269,Quality inspection delay,45
+101,277,Machine maintenance,45
+102,279,Tool breakage,36
+103,282,Changeover / Setup,44
+104,284,Tool breakage,40
+105,285,Tool breakage,34
+106,288,Quality inspection delay,34
+107,290,Tool breakage,50
+108,292,Changeover / Setup,39
+109,293,Changeover / Setup,38
+110,297,Material shortage,42
+111,299,Machine maintenance,50
+112,300,Material shortage,35
+113,304,Machine maintenance,30
+114,308,Machine maintenance,49
+115,313,Tool breakage,49
+116,316,Quality inspection delay,45
+117,318,Machine maintenance,41
+118,319,Machine maintenance,36
+119,326,Machine maintenance,34
+120,328,Material shortage,33
+121,330,Material shortage,39
+122,332,Tool breakage,34
+123,336,Material shortage,42
+124,342,Material shortage,45
+125,345,Quality inspection delay,48
+126,350,Tool breakage,46
+127,353,Machine maintenance,35
+128,357,Changeover / Setup,33
+129,358,Changeover / Setup,38
+130,360,Machine maintenance,33
+131,362,Machine maintenance,39
+132,363,Machine maintenance,43
+133,364,Changeover / Setup,34
+134,366,Tool breakage,31
+135,369,Quality inspection delay,31
+136,371,Quality inspection delay,37
+137,372,Machine maintenance,44
+138,375,Changeover / Setup,34
+139,379,Tool breakage,47
+140,383,Quality inspection delay,50
+141,384,Tool breakage,33
+142,389,Material shortage,43
+143,390,Tool breakage,35
+144,396,Changeover / Setup,45
+145,399,Changeover / Setup,42
+146,400,Machine maintenance,40
+147,401,Tool breakage,33
+148,402,Material shortage,33
+149,405,Tool breakage,39
+150,408,Machine maintenance,43
+151,409,Material shortage,50
+152,411,Quality inspection delay,31
+153,415,Quality inspection delay,40
+154,417,Material shortage,47
+155,418,Tool breakage,47
+156,420,Tool breakage,48
+157,427,Changeover / Setup,35
+158,429,Quality inspection delay,31
+159,432,Changeover / Setup,49
+160,440,Tool breakage,38
+161,444,Material shortage,42
+162,447,Machine maintenance,40
+163,448,Material shortage,45
+164,454,Material shortage,48
+165,455,Changeover / Setup,49
+166,456,Machine maintenance,35
+167,458,Changeover / Setup,38
+168,460,Material shortage,35
+169,462,Tool breakage,43
+170,465,Tool breakage,38
+171,469,Changeover / Setup,50
+172,470,Tool breakage,44
+173,471,Tool breakage,45
+174,472,Tool breakage,30
+175,473,Quality inspection delay,50
+176,477,Tool breakage,41
+177,481,Material shortage,35
+178,482,Machine maintenance,40
+179,483,Machine maintenance,38
+180,486,Machine maintenance,50
+181,489,Tool breakage,36
+182,492,Quality inspection delay,33
+183,493,Material shortage,44
+184,497,Quality inspection delay,43
+185,499,Machine maintenance,31
+186,500,Material shortage,41
+187,501,Material shortage,44
+188,510,Material shortage,39
+189,513,Material shortage,47
+190,515,Material shortage,37
+191,534,Material shortage,37
+192,535,Tool breakage,32
+193,537,Machine maintenance,46
+194,539,Machine maintenance,36
+195,546,Changeover / Setup,45
+196,549,Material shortage,39
+197,550,Machine maintenance,36
+198,552,Changeover / Setup,49
+199,555,Tool breakage,35
+200,557,Changeover / Setup,43
+201,558,Material shortage,37
+202,559,Changeover / Setup,43
+203,562,Tool breakage,39
+204,565,Material shortage,41
+205,566,Quality inspection delay,49
+206,568,Tool breakage,36
+207,570,Changeover / Setup,38
+208,572,Changeover / Setup,42
+209,573,Changeover / Setup,33
+210,575,Machine maintenance,50
+211,581,Machine maintenance,39
+212,584,Changeover / Setup,43
+213,591,Material shortage,44
+214,594,Quality inspection delay,40
+215,596,Quality inspection delay,40
+216,598,Changeover / Setup,49
+217,599,Quality inspection delay,37
+218,600,Changeover / Setup,47
+219,603,Machine maintenance,50
+220,609,Machine maintenance,46
+221,612,Machine maintenance,45
+222,615,Changeover / Setup,39
+223,617,Material shortage,46
+224,619,Tool breakage,48
+225,621,Machine maintenance,34
+226,623,Quality inspection delay,31
+227,627,Machine maintenance,40
+228,631,Quality inspection delay,43
+229,632,Changeover / Setup,31
+230,633,Quality inspection delay,30
+231,637,Changeover / Setup,34
+232,639,Machine maintenance,42
+233,644,Tool breakage,38
+234,648,Tool breakage,41
+235,651,Changeover / Setup,47
+236,657,Tool breakage,34
+237,658,Tool breakage,34
+238,659,Changeover / Setup,49
+239,660,Machine maintenance,31
+240,662,Tool breakage,30
+241,663,Machine maintenance,34
+242,669,Machine maintenance,37
+243,670,Changeover / Setup,41
+244,675,Changeover / Setup,37
+245,676,Tool breakage,32
+246,677,Quality inspection delay,42
+247,680,Changeover / Setup,49
+248,681,Material shortage,30
+249,682,Machine maintenance,35
+250,684,Changeover / Setup,41
+251,686,Material shortage,36
+252,688,Tool breakage,47
+253,689,Material shortage,47
+254,690,Machine maintenance,50
+255,691,Material shortage,44
+256,694,Machine maintenance,33
+257,695,Material shortage,42
+258,696,Quality inspection delay,46
+259,699,Material shortage,43
+260,701,Machine maintenance,47
+261,703,Machine maintenance,38
+262,705,Quality inspection delay,40
+263,707,Quality inspection delay,48
+264,709,Machine maintenance,40
+265,713,Quality inspection delay,36
+266,716,Tool breakage,32
+267,718,Changeover / Setup,33
+268,720,Material shortage,36
+269,724,Changeover / Setup,50
+270,730,Machine maintenance,38
+271,732,Quality inspection delay,47
+272,733,Machine maintenance,39
+273,734,Quality inspection delay,41
+274,743,Changeover / Setup,34
+275,744,Changeover / Setup,46
+276,745,Machine maintenance,31
+277,747,Material shortage,46
+278,749,Machine maintenance,49
+279,750,Tool breakage,49
+280,751,Quality inspection delay,45
+281,753,Machine maintenance,49
+282,754,Quality inspection delay,32
+283,759,Machine maintenance,35
+284,760,Material shortage,33
+285,761,Changeover / Setup,42
+286,764,Material shortage,45
+287,765,Quality inspection delay,37
+288,766,Changeover / Setup,47
+289,772,Machine maintenance,34
+290,773,Tool breakage,45
+291,777,Machine maintenance,46
+292,780,Tool breakage,43
+293,781,Changeover / Setup,37
+294,783,Quality inspection delay,32
+295,785,Changeover / Setup,47
+296,787,Machine maintenance,46
+297,789,Changeover / Setup,41
+298,791,Tool breakage,47
+299,793,Changeover / Setup,35
+300,794,Quality inspection delay,38
+301,795,Changeover / Setup,44
+302,797,Tool breakage,39
+303,798,Tool breakage,30
+304,803,Changeover / Setup,47
+305,804,Quality inspection delay,35
+306,808,Machine maintenance,33
+307,811,Quality inspection delay,49
+308,812,Material shortage,39
+309,813,Machine maintenance,45
+310,816,Quality inspection delay,37
+311,817,Changeover / Setup,49
+312,818,Changeover / Setup,36
+313,821,Material shortage,31
+314,822,Tool breakage,44
+315,824,Machine maintenance,39
+316,825,Quality inspection delay,37
+317,826,Tool breakage,50
+318,828,Material shortage,36
+319,831,Quality inspection delay,47
+320,833,Machine maintenance,32
+321,837,Machine maintenance,40
+322,839,Quality inspection delay,33
+323,841,Quality inspection delay,41
+324,845,Quality inspection delay,44
+325,849,Material shortage,36
+326,853,Material shortage,44
+327,854,Changeover / Setup,38
+328,857,Quality inspection delay,49
+329,858,Tool breakage,32
+330,859,Machine maintenance,48
+331,861,Quality inspection delay,36
+332,862,Changeover / Setup,45
+333,864,Material shortage,47
+334,866,Quality inspection delay,39
+335,867,Changeover / Setup,32
+336,868,Changeover / Setup,45
+337,869,Machine maintenance,33
+338,871,Machine maintenance,40
+339,872,Quality inspection delay,30
+340,873,Material shortage,49
+341,875,Tool breakage,46
+342,879,Material shortage,31
+343,884,Tool breakage,33
+344,887,Machine maintenance,37
+345,888,Quality inspection delay,32
+346,890,Changeover / Setup,49
+347,893,Changeover / Setup,40
+348,896,Quality inspection delay,33
+349,900,Tool breakage,35
+350,903,Tool breakage,34
+351,904,Machine maintenance,40
+352,906,Machine maintenance,37
+353,912,Changeover / Setup,43
+354,913,Changeover / Setup,34
+355,916,Machine maintenance,41
+356,918,Changeover / Setup,40
+357,925,Changeover / Setup,43
+358,926,Tool breakage,43
+359,929,Quality inspection delay,45
+360,933,Changeover / Setup,47
+361,936,Machine maintenance,35
+362,941,Material shortage,32
+363,942,Tool breakage,43
+364,945,Changeover / Setup,30
+365,946,Quality inspection delay,50
+366,947,Material shortage,38
+367,948,Changeover / Setup,49
+368,951,Machine maintenance,37
+369,953,Changeover / Setup,44
+370,954,Changeover / Setup,31
+371,964,Quality inspection delay,45
+372,965,Machine maintenance,31
+373,969,Machine maintenance,31
+374,972,Machine maintenance,38
+375,973,Machine maintenance,38
+376,976,Quality inspection delay,41
+377,977,Tool breakage,37
+378,978,Quality inspection delay,47
+379,984,Machine maintenance,36
+380,987,Material shortage,31
+381,988,Quality inspection delay,50
+382,990,Changeover / Setup,30
+383,991,Tool breakage,35
+384,992,Machine maintenance,48
+385,993,Tool breakage,49
+386,994,Changeover / Setup,33
+387,995,Tool breakage,44
+388,997,Tool breakage,45
+389,1001,Changeover / Setup,36
+390,1002,Quality inspection delay,45
+391,1008,Material shortage,39
+392,1012,Machine maintenance,44
+393,1013,Changeover / Setup,36
+394,1014,Tool breakage,44
+395,1015,Tool breakage,39
+396,1017,Quality inspection delay,44
+397,1021,Material shortage,34
+398,1023,Changeover / Setup,46
+399,1025,Machine maintenance,33
+400,1026,Quality inspection delay,39
+401,1032,Changeover / Setup,36
+402,1034,Quality inspection delay,32
+403,1035,Quality inspection delay,33
+404,1038,Quality inspection delay,30
+405,1041,Machine maintenance,45
+406,1042,Tool breakage,37
+407,1044,Changeover / Setup,41
+408,1046,Material shortage,40
+409,1051,Quality inspection delay,34
+410,1053,Material shortage,49
+411,1056,Changeover / Setup,38
+412,1058,Changeover / Setup,39
+413,1059,Machine maintenance,40
+414,1060,Changeover / Setup,35
+415,1062,Machine maintenance,35
+416,1071,Machine maintenance,35
+417,1073,Machine maintenance,48
+418,1090,Quality inspection delay,39
+419,1093,Material shortage,47
+420,1098,Tool breakage,32
+421,1101,Changeover / Setup,41
+422,1102,Machine maintenance,33
+423,1105,Quality inspection delay,43
+424,1109,Tool breakage,30
+425,1110,Tool breakage,42
+426,1113,Quality inspection delay,35

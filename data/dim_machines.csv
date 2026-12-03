@@ -1,0 +1,13 @@
+machine_id,machine_code,machine_type,work_center
+1,CNC-TURNING-01,CNC Lathe,Shafts Section
+2,CNC-TURNING-02,CNC Lathe,Shafts Section
+3,CNC-TURNING-03,CNC Lathe,Shafts Section
+4,CNC-TURNING-04,CNC Lathe,Shafts Section
+5,CNC-MILLING-01,4-Axis Milling,Housings Section
+6,CNC-MILLING-02,3-Axis Milling,Housings Section
+7,CNC-MILLING-03,4-Axis Milling,Housings Section
+8,CNC-MILLING-04,5-Axis Milling,Housings Section
+9,CNC-GRINDING-01,Surface Grinder,Finishing Section
+10,CNC-GRINDING-02,Cylindrical Grinder,Finishing Section
+11,CNC-BORING-01,Boring Machine,Heavy Parts Section
+12,CNC-BORING-02,Boring Machine,Heavy Parts Section

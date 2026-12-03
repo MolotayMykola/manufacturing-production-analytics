@@ -1,0 +1,6 @@
+part_id,part_code,part_name,standard_cycle_time_sec
+1,FLANGE-102,Pump Flange,180
+2,SHAFT-088,Rotor Shaft,240
+3,BUSHING-12,Bronze Bushing,120
+4,GEAR-05,Bevel Gear,300
+5,VALVE-BODY-01,Valve Housing,420
