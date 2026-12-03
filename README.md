@@ -142,4 +142,4 @@ The layered-CTE data generator follows a public SQL tutorial by SoftwareNuggets.
 
 ---
 
-**Author:** Mykola Molotay
+**Author:** Mykola Molotay · [LinkedIn]([https://www.linkedin.com/in/mykola-molotay/](https://www.linkedin.com/in/mykola-molotay/)) · [GitHub]([https://github.com/MolotayMykola](https://github.com/MolotayMykola))
