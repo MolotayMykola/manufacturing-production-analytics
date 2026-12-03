@@ -141,5 +141,4 @@ PostgreSQL · DataGrip · Power BI Desktop (DAX, data modelling)
 The layered-CTE data generator follows a public SQL tutorial by SoftwareNuggets. The initial script (table layout and a first data generator) was produced with an AI assistant (Claude). I adapted it (three 8-hour shifts instead of four, operator and supervisor both linked to the employee dimension, planned minutes stored in the fact table), rewrote and extended the generator, debugged the queries and built the Power BI model and dashboards. Claude also acted as a tutor and reviewer during the project and helped draft this README.
 
 ---
-
-**Author:** Mykola Molotay · [LinkedIn]([https://www.linkedin.com/in/mykola-molotay/](https://www.linkedin.com/in/mykola-molotay/)) · [GitHub]([https://github.com/MolotayMykola](https://github.com/MolotayMykola))
+**Author:** Mykola Molotay · [LinkedIn](https://www.linkedin.com/in/mykola-molotay/) · [GitHub](https://github.com/MolotayMykola)
